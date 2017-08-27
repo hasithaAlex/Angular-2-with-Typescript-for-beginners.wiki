@@ -1,0 +1,16 @@
+Architecture of Angular 2 
+
+1. Component (Encapsulate the template, data and behavior of the view)
+   * This is class that have properties and methords
+   * components are decoupled from the DOM (to help component unit testable)      
+
+2. Directives 
+   * To modify DOM elements and/or extend their behavior. Angular has build in directives other wise you can create custom 
+directives   
+3. Routers
+   * Responsible for navigation  
+4. Services 
+   * Component need to talk back end API.  
+
+
+
