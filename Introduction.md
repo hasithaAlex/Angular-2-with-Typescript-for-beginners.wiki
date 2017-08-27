@@ -1,4 +1,4 @@
-Architecture of Angular 2 
+## Architecture of Angular 2 
 
 1. Component (Encapsulate the template, data and behavior of the view)
    * This is class that have properties and methords
@@ -13,4 +13,7 @@ directives
    * Component need to talk back end API.  
 
 
-
+## Project Architecture 
+1. tsconfig.json - configuration file for typescript 
+2. typing.json - another configuration file for typescript (static file checking and insistence regarding other JavaScript libraries)
+3. package.json - node Package configuration  
