@@ -11,6 +11,16 @@ directives
    * Responsible for navigation  
 4. Services 
    * Component need to talk back end API.  
+5. Decorator 
+   * it's like attribute in C# or annotation in java 
+Component Decorator
+<pre>  
+import { Component } from 'angular2/core';
+@Component({
+    .....
+})
+</pre>
+
 
 
 ## Project Architecture 
