@@ -34,9 +34,9 @@ import { Component } from 'angular2/core';
 @Component({
     selector: 'courses',
     template: `
-    <ul *ngFor="#course of courses">
-        <li>{{course}}</li>
-    </ul>
+    __ul *ngFor="#course of courses"__
+        __li>{{course}}__/li__
+    __/ul__
     `,
     providers: [CourseService]
 
@@ -63,9 +63,9 @@ import { CourseService } from './course.servece';
 @Component({
     selector: 'courses',
     template: `
-    <ul *ngFor="#course of courses">
-        <li>{{course}}</li>
-    </ul>
+    __ul *ngFor="#course of courses"__
+        __li__{{course}}__/li__
+    __/ul__
     `,
     providers: [CourseService]
 })
