@@ -27,3 +27,56 @@ import { Component } from 'angular2/core';
 1. tsconfig.json - configuration file for typescript 
 2. typing.json - another configuration file for typescript (static file checking and insistence regarding other JavaScript libraries)
 3. package.json - node Package configuration  
+
+## ngFor
+<pre>
+
+@Component({
+    selector: 'courses',
+    template: `
+    <ul *ngFor="#course of courses">
+        <li>{{course}}</li>
+    </ul>
+    `,
+    providers: [CourseService]
+
+})
+
+export class CoursesComponent{
+    courses: string[] = ["test1","test2","test3"];
+}
+</pre>
+
+## Services 
+<pre>
+--course.service.ts
+export class CourseService{
+    getCourses() : string[]{
+        return ["CDAP","CDAPII","SEIII","SETM","ITPM"];
+    }
+}
+</pre>
+
+<pre>
+import { Component } from 'angular2/core';
+import { CourseService } from './course.servece';
+@Component({
+    selector: 'courses',
+    template: `
+    <ul *ngFor="#course of courses">
+        <li>{{course}}</li>
+    </ul>
+    `,
+    providers: [CourseService]
+})
+
+export class CoursesComponent{
+    courses: string[] = [];
+    constructor(courseService: CourseService){
+        let courses =  courseService.getCourses();
+        for (var index = 0; index < courses.length; index++) {
+            this.courses.push(courses[index]);
+        }
+    }
+}
+</pre>
